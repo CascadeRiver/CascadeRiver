@@ -1,9 +1,10 @@
-# Hi. I'm CascadeRiver.
+# Prologue
 
-### About
-I am a student of computer programming, those who don't know me, just call me Cascade.
+>In legends, they dreamt of this nature.\
+A magical place of retreat.\
+To some, a sign of prosperity, it is.\
+Put it simply, it will all flow clearly.
 
-### Lore and History
-No lore. Just a new person trying out new subjects.
+_- From 'Springflow', by CascadeRiver_
 
-# End. Thanks for reading this!
+# End.
